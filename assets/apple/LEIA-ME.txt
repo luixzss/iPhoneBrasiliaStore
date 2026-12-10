@@ -1,0 +1,21 @@
+FOTOS DOS iPHONE (apple.com/br/iphone)
+
+O site ja tenta carregar as fotos direto do site da Apple. Para o site nao depender do
+endereco da Apple (que pode mudar), baixe as imagens e salve nesta pasta com estes nomes.
+O site usa a copia local quando ela existe.
+
+Nome do arquivo        Foto (endereco)
+iphone-18-pro.jpg      https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_18_pro__dj48ysc0yagm_large.jpg
+iphone-duo.jpg         https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_duo__hefmlegzwbmi_large.jpg
+iphone-air.jpg         https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_air__b5qmgl05ojyq_large.jpg
+iphone-17.jpg          https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_17__fb1277oq3eaa_large.jpg
+iphone-17e.jpg         https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_17e__cq5ygzct314y_large.jpg
+iphone-16.jpg          https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_16__b6tkv86m2gc2_large.jpg
+
+Credito: o site mostra "Foto: Apple" com link para https://www.apple.com/br/iphone/ no hero,
+na janela de detalhes, no rodape e no aviso do catalogo. O texto fica em catalog.js (STORE.creditText / creditUrl).
+
+Xiaomi e JBL nao tem foto: aparecem como quadro com o nome. Para colocar foto, salve em
+assets/ e adicione o caminho em "images" do produto em catalog.js.
+
+INICIO DO SITE: iphone-18-pro-sem-fundo.png (recorte transparente) e iphone-18-pro-hero.jpg (foto original usada para gerar o recorte).

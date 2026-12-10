@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0710">
+  <meta name="description" content="iPhone Brasília Store: venda de iPhone, iPad, MacBook, JBL e Xiaomi. Novos e lacrados com garantia de 12 meses na Feira dos Importados do SIA, Bloco A, Loja 05, Brasília (DF).">
+  <title>iPhone Brasília Store | iPhone, iPad, MacBook, JBL e Xiaomi</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#catalogo">Ir para o catálogo</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="iPhone Brasília, início">iPhone <span>Brasília</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#lojas">Loja</a>
+    </nav>
+    <a class="header-cta" href="#lojas">WhatsApp</a>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Abrir carrinho">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span class="cart-count" id="cartCount" hidden>0</span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <h1 id="heroTitle">Tecnologia em outro nível.</h1>
+        <p>iPhone, JBL e Xiaomi com garantia de preço, além de assistência técnica. Veja o catálogo e confirme estoque e condições direto com a equipe.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+          <a class="btn btn-ghost" href="#lojas">Nossa loja</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <div class="media hero-media" data-label="iPhone 18 Pro">
+          <img alt="iPhone 18 Pro" data-srcs="assets/apple/iphone-18-pro-sem-fundo.png|assets/apple/iphone-18-pro-hero.jpg|https://www.apple.com/v/iphone/home/ck/images/overview/select/iphone_18_pro__dj48ysc0yagm_large.jpg" fetchpriority="high">
+        </div>
+        <figcaption>
+          <strong>iPhone 18 Pro</strong>
+          <span>a partir de R$ 8.899 no Pix/Dinheiro</span>
+          
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="pay wrap" aria-label="Formas de pagamento e diferenciais">
+      <p class="pay-item"><strong>Até 18x</strong><span>no cartão de crédito (c/ juros) ou à vista no Pix/Dinheiro</span></p>
+      <p class="pay-item"><strong>12 meses</strong><span>de garantia • aparelhos novos e lacrados</span></p>
+      <p class="pay-item"><strong>Seu iPhone vale</strong><span>dê seu iPhone na entrada e pague a diferença</span></p>
+      <p class="pay-note">Valores de tabela válidos para Pix ou dinheiro. Estoque, cores e condições sujeitos a confirmação pela loja.</p>
+    </section>
+
+    <section class="intro wrap" id="sobre">
+      <h2>Mais que um aparelho. Uma nova experiência.</h2>
+      <p>Na iPhone Brasília Store, você compra seu iPhone com garantia de preço e conta com assistência técnica de quem entende de Apple, JBL e Xiaomi. Explore o catálogo e fale com a equipe para encontrar o modelo certo.</p>
+    </section>
+
+    <section class="catalog wrap" id="catalogo" aria-labelledby="catTitle">
+      <div class="catalog-head">
+        <h2 id="catTitle">Catálogo</h2>
+        <p class="catalog-sub">Toque em um aparelho para ver detalhes.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filtrar por categoria">
+          <button class="chip is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="chip" data-filter="iphone" aria-pressed="false">iPhone</button>
+          <button class="chip" data-filter="ipad-mac" aria-pressed="false">iPad &amp; Mac</button>
+          <button class="chip" data-filter="jbl" aria-pressed="false">JBL</button>
+          <button class="chip" data-filter="xiaomi" aria-pressed="false">Xiaomi</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">Buscar aparelho</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="search" type="search" placeholder="Buscar aparelho" autocomplete="off">
+        </label>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <p><strong>Nenhum aparelho encontrado.</strong> Limpe a busca ou pergunte à equipe se o modelo está disponível.</p>
+        <a class="btn btn-ghost" href="#lojas">Ver loja e WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="contact" id="lojas" aria-labelledby="storesTitle">
+      <div class="contact-inner">
+        <h2 id="storesTitle">Nossa loja</h2>
+        <p>Venha até a Feira dos Importados do SIA (Bloco A, Loja 05) ou chame no WhatsApp para confirmar modelos, cores, troca e parcelamento em até 18x.</p>
+        <div class="stores" id="storeGrid"></div>
+        <div class="contact-actions">
+          <a class="btn btn-ghost" data-ig target="_blank" rel="noopener" href="https://www.instagram.com/iphonebrasiliastore/">Instagram <span data-ig-handle>@iphonebrasiliastore</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top">iPhone <span>Brasília</span></a>
+    <small>© <span id="year"></span> axora. </small>
+    <a class="back-top" data-ig target="_blank" rel="noopener" href="https://www.instagram.com/iphonebrasiliastore/">Instagram</a>
+    <a class="back-top" href="#top">Voltar ao topo</a>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="mName">
+    <button class="modal-close" id="modalClose" aria-label="Fechar detalhes">×</button>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <dialog class="drawer" id="drawer" aria-labelledby="cartTitle">
+    <div class="drawer-inner">
+      <header class="drawer-head">
+        <h2 id="cartTitle">Seu carrinho</h2>
+        <button type="button" class="modal-close drawer-close" id="drawerClose" aria-label="Fechar carrinho">×</button>
+      </header>
+      <div class="drawer-scroll">
+        <div id="cartEmpty" class="cart-empty" hidden>
+          <p><strong>Seu carrinho está vazio.</strong> Escolha um aparelho no catálogo e toque em Adicionar ao carrinho.</p>
+          <button type="button" class="btn btn-ghost" id="cartBrowse">Ver catálogo</button>
+        </div>
+        <ul class="cart-list" id="cartList"></ul>
+        <form class="cart-form" id="cartForm" novalidate hidden>
+          <h3>Seus dados</h3>
+          <label class="field"><span>Nome</span><input id="cartName" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+          <p class="field-error" id="cartNameError" role="alert" hidden>Informe seu nome para enviar o pedido.</p>
+          <label class="field"><span>Enviar pedido para</span><select id="cartStore"></select></label>
+          <label class="field"><span>Forma de pagamento</span><select id="cartPay"></select></label>
+          <label class="field"><span>Recebimento</span><select id="cartDelivery"></select></label>
+          <label class="field"><span>Observações</span><textarea id="cartNotes" rows="3" placeholder="Troca de aparelho, dúvidas, prazo..."></textarea></label>
+        </form>
+      </div>
+      <footer class="drawer-foot" id="cartFoot" hidden>
+        <div class="cart-total">
+          <span>Estimativa Pix / Dinheiro</span>
+          <strong id="cartTotal">R$ 0</strong>
+        </div>
+        <p class="cart-total-note" id="cartTotalNote"></p>
+        <button type="button" class="btn btn-primary btn-block" id="cartSend">Enviar pedido pelo WhatsApp</button>
+        <button type="button" class="link-btn" id="cartClear">Esvaziar carrinho</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toastText"></span>
+    <button type="button" id="toastAction">Ver carrinho</button>
+  </div>
+
+  <script src="catalog.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
